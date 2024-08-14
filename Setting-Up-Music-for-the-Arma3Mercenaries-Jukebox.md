@@ -11,6 +11,7 @@ The Arma3Mercenaries Jukebox system is designed to provide customizable music pl
 
 Place your music files in a folder named `music` within your main mission folder. The directory structure should look like this:
 
+```
 MainMissionFolder/
 │
 ├── music/
@@ -34,6 +35,7 @@ MainMissionFolder/
 │
 └── description.ext
 
+```
 ### Adding Your Own Tracks
 
 To add your own music, simply place the .ogg files into the music folder. Ensure the files are properly named and referenced in your configuration file.
@@ -42,6 +44,7 @@ To add your own music, simply place the .ogg files into the music folder. Ensure
 
 The configuration file arma3mercenaries_jukeboxMusic.hpp defines each track, including its name, file path, and metadata like artist and title. Below is an example of how to structure your tracks:
 
+```
 class CfgMusic {
     class myTrack1 {
         name = "myTrack1";
@@ -63,6 +66,7 @@ class CfgMusic {
     };
     // Add your own tracks here
 };
+```
 
 ### Example Tracks
 
